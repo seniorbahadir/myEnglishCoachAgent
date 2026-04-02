@@ -1,1315 +1,1531 @@
 [
   {
-    "word": "We need to discuss the final decision before Friday.",
-    "translation_tr": "Cuma gününden önce nihai kararı tartışmamız gerekiyor.",
-    "definition_en": "Cuma gününden önce nihai kararı tartışmamız gerekiyor.",
+    "word": "discuss",
+    "translation_tr": "tartışmak; konuşmak",
+    "definition_en": "tartışmak; konuşmak",
     "example_sentences": [
       "We need to discuss the final decision before Friday."
     ],
     "level": "B1"
   },
   {
-    "word": "Everyone shared their opinions during the meeting.",
-    "translation_tr": "Toplantı sırasında herkes görüşlerini paylaştı.",
-    "definition_en": "Toplantı sırasında herkes görüşlerini paylaştı.",
+    "word": "opinions",
+    "translation_tr": "görüşler; fikirler",
+    "definition_en": "görüşler; fikirler",
     "example_sentences": [
       "Everyone shared their opinions during the meeting."
     ],
     "level": "B1"
   },
   {
-    "word": "Can you describe the apartment in a few sentences?",
-    "translation_tr": "Daireyi birkaç cümleyle tanımlayabilir misin?",
-    "definition_en": "Daireyi birkaç cümleyle tanımlayabilir misin?",
+    "word": "describe",
+    "translation_tr": "tanımlamak; betimlemek",
+    "definition_en": "tanımlamak; betimlemek",
     "example_sentences": [
       "Can you describe the apartment in a few sentences?"
     ],
     "level": "B1"
   },
   {
-    "word": "I read two articles about personal finance last night.",
-    "translation_tr": "Dün gece kişisel finans hakkında iki makale okudum.",
-    "definition_en": "Dün gece kişisel finans hakkında iki makale okudum.",
+    "word": "articles",
+    "translation_tr": "makaleler; yazılar",
+    "definition_en": "makaleler; yazılar",
     "example_sentences": [
       "I read two articles about personal finance last night."
     ],
     "level": "B1"
   },
   {
-    "word": "It is polite to thank the seller for their help.",
-    "translation_tr": "Satıcıya yardımı için teşekkür etmek kibardır.",
-    "definition_en": "Satıcıya yardımı için teşekkür etmek kibardır.",
+    "word": "polite",
+    "translation_tr": "kibar; nazik",
+    "definition_en": "kibar; nazik",
     "example_sentences": [
       "It is polite to thank the seller for their help."
     ],
     "level": "B1"
   },
   {
-    "word": "They discussed the problem calmly and clearly.",
-    "translation_tr": "Sorunu sakin ve net bir şekilde tartıştılar.",
-    "definition_en": "Sorunu sakin ve net bir şekilde tartıştılar.",
-    "example_sentences": [
-      "They discussed the problem calmly and clearly."
-    ],
-    "level": "B1"
-  },
-  {
-    "word": "Good financial decisions require careful planning.",
-    "translation_tr": "İyi finansal kararlar dikkatli planlama gerektirir.",
-    "definition_en": "İyi finansal kararlar dikkatli planlama gerektirir.",
+    "word": "decisions",
+    "translation_tr": "kararlar",
+    "definition_en": "kararlar",
     "example_sentences": [
       "Good financial decisions require careful planning."
     ],
     "level": "B1"
   },
   {
-    "word": "She gave me useful advice about buying a car.",
-    "translation_tr": "Bana araba satın alma konusunda faydalı tavsiye verdi.",
-    "definition_en": "Bana araba satın alma konusunda faydalı tavsiye verdi.",
+    "word": "advice",
+    "translation_tr": "tavsiye; öğüt",
+    "definition_en": "tavsiye; öğüt",
     "example_sentences": [
       "She gave me useful advice about buying a car."
     ],
     "level": "B1"
   },
   {
-    "word": "We got a good deal on the washing machine.",
-    "translation_tr": "Çamaşır makinesinde iyi bir fırsat yakaladık.",
-    "definition_en": "Çamaşır makinesinde iyi bir fırsat yakaladık.",
+    "word": "deal",
+    "translation_tr": "anlaşma; fırsat",
+    "definition_en": "anlaşma; fırsat",
     "example_sentences": [
       "We got a good deal on the washing machine."
     ],
     "level": "B1"
   },
   {
-    "word": "The account holder must sign the form.",
-    "translation_tr": "Hesap sahibi formu imzalamalıdır.",
-    "definition_en": "Hesap sahibi formu imzalamalıdır.",
+    "word": "holder",
+    "translation_tr": "sahip; hamil; tutucu",
+    "definition_en": "sahip; hamil; tutucu",
     "example_sentences": [
       "The account holder must sign the form."
     ],
     "level": "B1"
   },
   {
-    "word": "I paid for the groceries with my debit card.",
-    "translation_tr": "Market alışverişini banka kartımla ödedim.",
-    "definition_en": "Market alışverişini banka kartımla ödedim.",
+    "word": "debit card",
+    "translation_tr": "banka kartı; debit kart",
+    "definition_en": "banka kartı; debit kart",
     "example_sentences": [
       "I paid for the groceries with my debit card."
     ],
     "level": "B1"
   },
   {
-    "word": "The road is wide enough for two cars.",
-    "translation_tr": "Yol iki araba için yeterince geniş.",
-    "definition_en": "Yol iki araba için yeterince geniş.",
+    "word": "wide",
+    "translation_tr": "geniş",
+    "definition_en": "geniş",
     "example_sentences": [
       "The road is wide enough for two cars."
     ],
     "level": "B1"
   },
   {
-    "word": "Please write a simple definition of the word 'budget'.",
-    "translation_tr": "Lütfen 'budget' kelimesinin basit bir tanımını yaz.",
-    "definition_en": "Lütfen 'budget' kelimesinin basit bir tanımını yaz.",
+    "word": "definition",
+    "translation_tr": "tanım",
+    "definition_en": "tanım",
     "example_sentences": [
       "Please write a simple definition of the word 'budget'."
     ],
     "level": "B1"
   },
   {
-    "word": "The police reviewed the security footage from the shop.",
-    "translation_tr": "Polis dükkândaki güvenlik görüntülerini inceledi.",
-    "definition_en": "Polis dükkândaki güvenlik görüntülerini inceledi.",
+    "word": "footage",
+    "translation_tr": "görüntü kaydı; video görüntüsü",
+    "definition_en": "görüntü kaydı; video görüntüsü",
     "example_sentences": [
       "The police reviewed the security footage from the shop."
     ],
     "level": "B1"
   },
   {
-    "word": "Where might I find a cheaper apartment in this area?",
-    "translation_tr": "Bu bölgede daha ucuz bir daireyi nerede bulabilirim?",
-    "definition_en": "Bu bölgede daha ucuz bir daireyi nerede bulabilirim?",
+    "word": "where might",
+    "translation_tr": "...nerede olabilir?; ...nerede bulabilirim?",
+    "definition_en": "...nerede olabilir?; ...nerede bulabilirim?",
     "example_sentences": [
       "Where might I find a cheaper apartment in this area?"
     ],
     "level": "B1"
   },
   {
-    "word": "I saw the advertisement in the local newspaper.",
-    "translation_tr": "İlanı yerel gazetede gördüm.",
-    "definition_en": "İlanı yerel gazetede gördüm.",
+    "word": "advertisement",
+    "translation_tr": "reklam; ilan",
+    "definition_en": "reklam; ilan",
     "example_sentences": [
       "I saw the advertisement in the local newspaper."
     ],
     "level": "B1"
   },
   {
-    "word": "The store offered free shipping on large orders.",
-    "translation_tr": "Mağaza büyük siparişlerde ücretsiz kargo sundu.",
-    "definition_en": "Mağaza büyük siparişlerde ücretsiz kargo sundu.",
+    "word": "offer",
+    "translation_tr": "teklif; sunmak; fırsat",
+    "definition_en": "teklif; sunmak; fırsat",
     "example_sentences": [
       "The store offered free shipping on large orders."
     ],
     "level": "B1"
   },
   {
-    "word": "Small spending habits can affect your budget.",
-    "translation_tr": "Küçük harcama alışkanlıkları bütçeni etkileyebilir.",
-    "definition_en": "Küçük harcama alışkanlıkları bütçeni etkileyebilir.",
+    "word": "habits",
+    "translation_tr": "alışkanlıklar",
+    "definition_en": "alışkanlıklar",
     "example_sentences": [
       "Small spending habits can affect your budget."
     ],
     "level": "B1"
   },
   {
-    "word": "Please read the notes below before you sign.",
-    "translation_tr": "Lütfen imzalamadan önce aşağıdaki notları okuyun.",
-    "definition_en": "Lütfen imzalamadan önce aşağıdaki notları okuyun.",
+    "word": "below",
+    "translation_tr": "aşağıda; altında",
+    "definition_en": "aşağıda; altında",
     "example_sentences": [
       "Please read the notes below before you sign."
     ],
     "level": "B1"
   },
   {
-    "word": "Groceries are getting more expensive every month.",
-    "translation_tr": "Market alışverişi her ay daha pahalı hale geliyor.",
-    "definition_en": "Market alışverişi her ay daha pahalı hale geliyor.",
+    "word": "groceries",
+    "translation_tr": "market alışverişi; erzak",
+    "definition_en": "market alışverişi; erzak",
     "example_sentences": [
       "Groceries are getting more expensive every month."
     ],
     "level": "B1"
   },
   {
-    "word": "She keeps her jewellery in a locked drawer.",
-    "translation_tr": "Takılarını kilitli bir çekmecede saklıyor.",
-    "definition_en": "Takılarını kilitli bir çekmecede saklıyor.",
+    "word": "jewellery",
+    "translation_tr": "mücevher; takı",
+    "definition_en": "mücevher; takı",
     "example_sentences": [
       "She keeps her jewellery in a locked drawer."
     ],
     "level": "B1"
   },
   {
-    "word": "Kitchen appliances can use a lot of electricity.",
-    "translation_tr": "Mutfak aletleri çok elektrik kullanabilir.",
-    "definition_en": "Mutfak aletleri çok elektrik kullanabilir.",
+    "word": "appliances",
+    "translation_tr": "ev aletleri",
+    "definition_en": "ev aletleri",
     "example_sentences": [
       "Kitchen appliances can use a lot of electricity."
     ],
     "level": "B1"
   },
   {
-    "word": "Keep all the invoices in one folder.",
-    "translation_tr": "Tüm faturaları tek bir klasörde sakla.",
-    "definition_en": "Tüm faturaları tek bir klasörde sakla.",
+    "word": "invoices",
+    "translation_tr": "faturalar",
+    "definition_en": "faturalar",
     "example_sentences": [
       "Keep all the invoices in one folder."
     ],
     "level": "B1"
   },
   {
-    "word": "The items were purchased online last week.",
-    "translation_tr": "Ürünler geçen hafta internetten satın alındı.",
-    "definition_en": "Ürünler geçen hafta internetten satın alındı.",
+    "word": "purchased",
+    "translation_tr": "satın almak; satın alınmış",
+    "definition_en": "satın almak; satın alınmış",
     "example_sentences": [
       "The items were purchased online last week."
     ],
     "level": "B1"
   },
   {
-    "word": "The subtotal does not include shipping.",
-    "translation_tr": "Ara toplam kargoyu içermez.",
-    "definition_en": "Ara toplam kargoyu içermez.",
+    "word": "subtotal",
+    "translation_tr": "ara toplam",
+    "definition_en": "ara toplam",
     "example_sentences": [
       "The subtotal does not include shipping."
     ],
     "level": "B1"
   },
   {
-    "word": "Sales tax is added at the checkout.",
-    "translation_tr": "Satış vergisi ödeme sırasında eklenir.",
-    "definition_en": "Satış vergisi ödeme sırasında eklenir.",
+    "word": "sales tax",
+    "translation_tr": "satış vergisi",
+    "definition_en": "satış vergisi",
     "example_sentences": [
       "Sales tax is added at the checkout."
     ],
     "level": "B1"
   },
   {
-    "word": "Shipping usually takes three to five business days.",
-    "translation_tr": "Gönderim genellikle üç ila beş iş günü sürer.",
-    "definition_en": "Gönderim genellikle üç ila beş iş günü sürer.",
+    "word": "shipping",
+    "translation_tr": "kargo; gönderim",
+    "definition_en": "kargo; gönderim",
     "example_sentences": [
       "Shipping usually takes three to five business days."
     ],
     "level": "B1"
   },
   {
-    "word": "The total due is shown at the bottom of the invoice.",
-    "translation_tr": "Ödenecek toplam tutar faturanın altında gösterilir.",
-    "definition_en": "Ödenecek toplam tutar faturanın altında gösterilir.",
+    "word": "total due",
+    "translation_tr": "ödenecek toplam tutar",
+    "definition_en": "ödenecek toplam tutar",
     "example_sentences": [
       "The total due is shown at the bottom of the invoice."
     ],
     "level": "B1"
   },
   {
-    "word": "Your balance is shown below the chart.",
-    "translation_tr": "Bakiyen grafiğin altında gösteriliyor.",
-    "definition_en": "Bakiyen grafiğin altında gösteriliyor.",
-    "example_sentences": [
-      "Your balance is shown below the chart."
-    ],
-    "level": "B1"
-  },
-  {
-    "word": "Each customer received a receipt.",
-    "translation_tr": "Her müşteri bir fiş aldı.",
-    "definition_en": "Her müşteri bir fiş aldı.",
+    "word": "each",
+    "translation_tr": "her; her biri",
+    "definition_en": "her; her biri",
     "example_sentences": [
       "Each customer received a receipt."
     ],
     "level": "B1"
   },
   {
-    "word": "The lift is not operating at the moment.",
-    "translation_tr": "Asansör şu anda çalışmıyor.",
-    "definition_en": "Asansör şu anda çalışmıyor.",
+    "word": "operating",
+    "translation_tr": "çalışan; işleyen",
+    "definition_en": "çalışan; işleyen",
     "example_sentences": [
       "The lift is not operating at the moment."
     ],
     "level": "B1"
   },
   {
-    "word": "They live in a high-rise near the city center.",
-    "translation_tr": "Şehir merkezine yakın yüksek katlı bir binada yaşıyorlar.",
-    "definition_en": "Şehir merkezine yakın yüksek katlı bir binada yaşıyorlar.",
+    "word": "high-rise",
+    "translation_tr": "yüksek katlı bina",
+    "definition_en": "yüksek katlı bina",
     "example_sentences": [
       "They live in a high-rise near the city center."
     ],
     "level": "B1"
   },
   {
-    "word": "The flat has all mod cons, including central heating.",
-    "translation_tr": "Dairede merkezi ısıtma dahil tüm modern olanaklar var.",
-    "definition_en": "Dairede merkezi ısıtma dahil tüm modern olanaklar var.",
+    "word": "mod cons",
+    "translation_tr": "modern yaşam olanakları",
+    "definition_en": "modern yaşam olanakları",
     "example_sentences": [
       "The flat has all mod cons, including central heating."
     ],
     "level": "B1"
   },
   {
-    "word": "The building has a communal garden.",
-    "translation_tr": "Binanın ortak bir bahçesi var.",
-    "definition_en": "Binanın ortak bir bahçesi var.",
+    "word": "communal",
+    "translation_tr": "ortak kullanımlı; ortak",
+    "definition_en": "ortak kullanımlı; ortak",
     "example_sentences": [
       "The building has a communal garden."
     ],
     "level": "B1"
   },
   {
-    "word": "The landlord plans a full modernisation of the kitchen.",
-    "translation_tr": "Ev sahibi mutfağın tam yenilenmesini planlıyor.",
-    "definition_en": "Ev sahibi mutfağın tam yenilenmesini planlıyor.",
+    "word": "modernisation",
+    "translation_tr": "modernizasyon; yenileştirme",
+    "definition_en": "modernizasyon; yenileştirme",
     "example_sentences": [
       "The landlord plans a full modernisation of the kitchen."
     ],
     "level": "B1"
   },
   {
-    "word": "They bought a semi-detached house in the suburbs.",
-    "translation_tr": "Banliyöde yarı müstakil bir ev satın aldılar.",
-    "definition_en": "Banliyöde yarı müstakil bir ev satın aldılar.",
+    "word": "semi-detached",
+    "translation_tr": "yarı müstakil; ikiz ev tipi",
+    "definition_en": "yarı müstakil; ikiz ev tipi",
     "example_sentences": [
       "They bought a semi-detached house in the suburbs."
     ],
     "level": "B1"
   },
   {
-    "word": "The two houses share a common wall.",
-    "translation_tr": "İki ev ortak bir duvar paylaşıyor.",
-    "definition_en": "İki ev ortak bir duvar paylaşıyor.",
+    "word": "common wall",
+    "translation_tr": "ortak duvar",
+    "definition_en": "ortak duvar",
     "example_sentences": [
       "The two houses share a common wall."
     ],
     "level": "B1"
   },
   {
-    "word": "There is a small garage on one side of the house.",
-    "translation_tr": "Evin bir yanında küçük bir garaj var.",
-    "definition_en": "Evin bir yanında küçük bir garaj var.",
+    "word": "one side",
+    "translation_tr": "bir taraf; bir yanda",
+    "definition_en": "bir taraf; bir yanda",
     "example_sentences": [
       "There is a small garage on one side of the house."
     ],
     "level": "B1"
   },
   {
-    "word": "Household bills have increased this winter.",
-    "translation_tr": "Ev giderleri bu kış arttı.",
-    "definition_en": "Ev giderleri bu kış arttı.",
+    "word": "household",
+    "translation_tr": "ev halkı; hane",
+    "definition_en": "ev halkı; hane",
     "example_sentences": [
       "Household bills have increased this winter."
     ],
     "level": "B1"
   },
   {
-    "word": "Try to learn useful phrases for formal emails.",
-    "translation_tr": "Resmî e-postalar için faydalı kalıplar öğrenmeye çalış.",
-    "definition_en": "Resmî e-postalar için faydalı kalıplar öğrenmeye çalış.",
+    "word": "phrases",
+    "translation_tr": "ifadeler; kalıplar",
+    "definition_en": "ifadeler; kalıplar",
     "example_sentences": [
       "Try to learn useful phrases for formal emails."
     ],
     "level": "B1"
   },
   {
-    "word": "Regular maintenance can prevent expensive repairs.",
-    "translation_tr": "Düzenli bakım pahalı tamirleri önleyebilir.",
-    "definition_en": "Düzenli bakım pahalı tamirleri önleyebilir.",
+    "word": "maintenance",
+    "translation_tr": "bakım",
+    "definition_en": "bakım",
     "example_sentences": [
       "Regular maintenance can prevent expensive repairs."
     ],
     "level": "B1"
   },
   {
-    "word": "Commuting from the countryside takes too long.",
-    "translation_tr": "Kırsaldan işe gidip gelmek çok uzun sürüyor.",
-    "definition_en": "Kırsaldan işe gidip gelmek çok uzun sürüyor.",
+    "word": "commuting",
+    "translation_tr": "işe gidip gelme",
+    "definition_en": "işe gidip gelme",
     "example_sentences": [
       "Commuting from the countryside takes too long."
     ],
     "level": "B1"
   },
   {
-    "word": "They moved to the countryside for a quieter life.",
-    "translation_tr": "Daha sakin bir yaşam için kırsala taşındılar.",
-    "definition_en": "Daha sakin bir yaşam için kırsala taşındılar.",
+    "word": "countryside",
+    "translation_tr": "kırsal; kır",
+    "definition_en": "kırsal; kır",
     "example_sentences": [
       "They moved to the countryside for a quieter life."
     ],
     "level": "B1"
   },
   {
-    "word": "You should be able to park here after 6 p.m.",
-    "translation_tr": "Akşam 6'dan sonra buraya park edebilmelisin.",
-    "definition_en": "Akşam 6'dan sonra buraya park edebilmelisin.",
+    "word": "be able to",
+    "translation_tr": "yapabilmek",
+    "definition_en": "yapabilmek",
     "example_sentences": [
       "You should be able to park here after 6 p.m."
     ],
     "level": "B1"
   },
   {
-    "word": "A hatchback is practical for city driving.",
-    "translation_tr": "Hatchback bir araba şehir içi kullanım için pratiktir.",
-    "definition_en": "Hatchback bir araba şehir içi kullanım için pratiktir.",
+    "word": "hatchback",
+    "translation_tr": "hatchback; arka kapaklı araba",
+    "definition_en": "hatchback; arka kapaklı araba",
     "example_sentences": [
       "A hatchback is practical for city driving."
     ],
     "level": "B1"
   },
   {
-    "word": "He dreams of buying a red convertible.",
-    "translation_tr": "Kırmızı bir üstü açılır araba almayı hayal ediyor.",
-    "definition_en": "Kırmızı bir üstü açılır araba almayı hayal ediyor.",
+    "word": "convertible",
+    "translation_tr": "üstü açılır araba",
+    "definition_en": "üstü açılır araba",
     "example_sentences": [
       "He dreams of buying a red convertible."
     ],
     "level": "B1"
   },
   {
-    "word": "We are looking for an affordable second-hand car.",
-    "translation_tr": "Uygun fiyatlı ikinci el bir araba arıyoruz.",
-    "definition_en": "Uygun fiyatlı ikinci el bir araba arıyoruz.",
+    "word": "affordable",
+    "translation_tr": "uygun fiyatlı",
+    "definition_en": "uygun fiyatlı",
     "example_sentences": [
       "We are looking for an affordable second-hand car."
     ],
     "level": "B1"
   },
   {
-    "word": "She was dissatisfied with the repair service.",
-    "translation_tr": "Tamir hizmetinden memnun kalmadı.",
-    "definition_en": "Tamir hizmetinden memnun kalmadı.",
+    "word": "dissatisfied",
+    "translation_tr": "memnuniyetsiz",
+    "definition_en": "memnuniyetsiz",
     "example_sentences": [
       "She was dissatisfied with the repair service."
     ],
     "level": "B1"
   },
   {
-    "word": "This car has enough storage for a family trip.",
-    "translation_tr": "Bu arabada aile gezisi için yeterli depolama alanı var.",
-    "definition_en": "Bu arabada aile gezisi için yeterli depolama alanı var.",
+    "word": "storage",
+    "translation_tr": "depolama alanı; bagaj alanı",
+    "definition_en": "depolama alanı; bagaj alanı",
     "example_sentences": [
       "This car has enough storage for a family trip."
     ],
     "level": "B1"
   },
   {
-    "word": "The dealer can provide a full service history.",
-    "translation_tr": "Bayi tam servis geçmişi sağlayabilir.",
-    "definition_en": "Bayi tam servis geçmişi sağlayabilir.",
+    "word": "provide",
+    "translation_tr": "sağlamak; sunmak",
+    "definition_en": "sağlamak; sunmak",
     "example_sentences": [
       "The dealer can provide a full service history."
     ],
     "level": "B1"
   },
   {
-    "word": "Storing tools in the boot keeps the cabin tidy.",
-    "translation_tr": "Aletleri bagajda saklamak iç kısmı düzenli tutar.",
-    "definition_en": "Aletleri bagajda saklamak iç kısmı düzenli tutar.",
+    "word": "storing",
+    "translation_tr": "depolama; saklama",
+    "definition_en": "depolama; saklama",
     "example_sentences": [
       "Storing tools in the boot keeps the cabin tidy."
     ],
     "level": "B1"
   },
   {
-    "word": "My car is getting old now, so it needs more repairs.",
-    "translation_tr": "Arabam artık eskimeye başladı, bu yüzden daha çok tamir gerekiyor.",
-    "definition_en": "Arabam artık eskimeye başladı, bu yüzden daha çok tamir gerekiyor.",
+    "word": "getting old now",
+    "translation_tr": "artık eskimeye başlıyor",
+    "definition_en": "artık eskimeye başlıyor",
     "example_sentences": [
       "My car is getting old now, so it needs more repairs."
     ],
     "level": "B1"
   },
   {
-    "word": "This is the least expensive model in the salesroom.",
-    "translation_tr": "Bu, satış salonundaki en ucuz model.",
-    "definition_en": "Bu, satış salonundaki en ucuz model.",
+    "word": "least",
+    "translation_tr": "en az; en düşük",
+    "definition_en": "en az; en düşük",
     "example_sentences": [
       "This is the least expensive model in the salesroom."
     ],
     "level": "B1"
   },
   {
-    "word": "We need a reliable car for long journeys.",
-    "translation_tr": "Uzun yolculuklar için güvenilir bir arabaya ihtiyacımız var.",
-    "definition_en": "Uzun yolculuklar için güvenilir bir arabaya ihtiyacımız var.",
+    "word": "reliable",
+    "translation_tr": "güvenilir",
+    "definition_en": "güvenilir",
     "example_sentences": [
       "We need a reliable car for long journeys."
     ],
     "level": "B1"
   },
   {
-    "word": "The seats are surprisingly comfortable.",
-    "translation_tr": "Koltuklar şaşırtıcı derecede rahat.",
-    "definition_en": "Koltuklar şaşırtıcı derecede rahat.",
+    "word": "comfortable",
+    "translation_tr": "rahat; konforlu",
+    "definition_en": "rahat; konforlu",
     "example_sentences": [
       "The seats are surprisingly comfortable."
     ],
     "level": "B1"
   },
   {
-    "word": "He took out a loan to buy the car.",
-    "translation_tr": "Arabayı almak için kredi çekti.",
-    "definition_en": "Arabayı almak için kredi çekti.",
+    "word": "loan",
+    "translation_tr": "kredi; borç",
+    "definition_en": "kredi; borç",
     "example_sentences": [
       "He took out a loan to buy the car."
     ],
     "level": "B1"
   },
   {
-    "word": "We saw the vehicle in the salesroom before the test drive.",
-    "translation_tr": "Aracı test sürüşünden önce satış salonunda gördük.",
-    "definition_en": "Aracı test sürüşünden önce satış salonunda gördük.",
+    "word": "salesroom",
+    "translation_tr": "satış salonu",
+    "definition_en": "satış salonu",
     "example_sentences": [
       "We saw the vehicle in the salesroom before the test drive."
     ],
     "level": "B1"
   },
   {
-    "word": "I found the car in the small ads section of the paper.",
-    "translation_tr": "Arabayı gazetenin küçük ilanlar bölümünde buldum.",
-    "definition_en": "Arabayı gazetenin küçük ilanlar bölümünde buldum.",
+    "word": "small ads",
+    "translation_tr": "küçük ilanlar; seri ilanlar",
+    "definition_en": "küçük ilanlar; seri ilanlar",
     "example_sentences": [
       "I found the car in the small ads section of the paper."
     ],
     "level": "B1"
   },
   {
-    "word": "Would you recommend this model for a new driver?",
-    "translation_tr": "Bu modeli yeni bir sürücü için önerir misin?",
-    "definition_en": "Bu modeli yeni bir sürücü için önerir misin?",
+    "word": "recommend",
+    "translation_tr": "tavsiye etmek; önermek",
+    "definition_en": "tavsiye etmek; önermek",
     "example_sentences": [
       "Would you recommend this model for a new driver?"
     ],
     "level": "B1"
   },
   {
-    "word": "Used cars are bought and sold every day online.",
-    "translation_tr": "İkinci el arabalar her gün internette alınıp satılıyor.",
-    "definition_en": "İkinci el arabalar her gün internette alınıp satılıyor.",
+    "word": "bought - sold",
+    "translation_tr": "alınıp satılan",
+    "definition_en": "alınıp satılan",
     "example_sentences": [
       "Used cars are bought and sold every day online."
     ],
     "level": "B1"
   },
   {
-    "word": "The total cost was higher than we expected.",
-    "translation_tr": "Toplam maliyet beklediğimizden yüksekti.",
-    "definition_en": "Toplam maliyet beklediğimizden yüksekti.",
+    "word": "cost",
+    "translation_tr": "maliyet; ücret",
+    "definition_en": "maliyet; ücret",
     "example_sentences": [
       "The total cost was higher than we expected."
     ],
     "level": "B1"
   },
   {
-    "word": "She is saving money for her wedding.",
-    "translation_tr": "Düğünü için para biriktiriyor.",
-    "definition_en": "Düğünü için para biriktiriyor.",
+    "word": "wedding",
+    "translation_tr": "düğün",
+    "definition_en": "düğün",
     "example_sentences": [
       "She is saving money for her wedding."
     ],
     "level": "B1"
   },
   {
-    "word": "Many guests wear formal clothes to weddings.",
-    "translation_tr": "Birçok misafir düğünlerde resmî kıyafet giyer.",
-    "definition_en": "Birçok misafir düğünlerde resmî kıyafet giyer.",
+    "word": "wear",
+    "translation_tr": "giymek; giyim",
+    "definition_en": "giymek; giyim",
     "example_sentences": [
       "Many guests wear formal clothes to weddings."
     ],
     "level": "B1"
   },
   {
-    "word": "She bought high-heeled shoes for the event.",
-    "translation_tr": "Etkinlik için yüksek topuklu ayakkabı aldı.",
-    "definition_en": "Etkinlik için yüksek topuklu ayakkabı aldı.",
+    "word": "high-heeled",
+    "translation_tr": "yüksek topuklu",
+    "definition_en": "yüksek topuklu",
     "example_sentences": [
       "She bought high-heeled shoes for the event."
     ],
     "level": "B1"
   },
   {
-    "word": "That coat was a real bargain.",
-    "translation_tr": "O palto gerçekten kelepirdi.",
-    "definition_en": "O palto gerçekten kelepirdi.",
+    "word": "bargain",
+    "translation_tr": "kelepir; uygun alışveriş; pazarlık",
+    "definition_en": "kelepir; uygun alışveriş; pazarlık",
     "example_sentences": [
       "That coat was a real bargain."
     ],
     "level": "B1"
   },
   {
-    "word": "The seller was willing to lower the price.",
-    "translation_tr": "Satıcı fiyatı düşürmeye istekliydi.",
-    "definition_en": "Satıcı fiyatı düşürmeye istekliydi.",
+    "word": "willing",
+    "translation_tr": "istekli",
+    "definition_en": "istekli",
     "example_sentences": [
       "The seller was willing to lower the price."
     ],
     "level": "B1"
   },
   {
-    "word": "Does the price include delivery?",
-    "translation_tr": "Fiyata teslimat dahil mi?",
-    "definition_en": "Fiyata teslimat dahil mi?",
+    "word": "include",
+    "translation_tr": "dahil etmek; içermek",
+    "definition_en": "dahil etmek; içermek",
     "example_sentences": [
       "Does the price include delivery?"
     ],
     "level": "B1"
   },
   {
-    "word": "You can request a refund within 14 days.",
-    "translation_tr": "14 gün içinde iade talep edebilirsin.",
-    "definition_en": "14 gün içinde iade talep edebilirsin.",
+    "word": "refund",
+    "translation_tr": "iade; geri ödeme",
+    "definition_en": "iade; geri ödeme",
     "example_sentences": [
       "You can request a refund within 14 days."
     ],
     "level": "B1"
   },
   {
-    "word": "When the microphone failed, the speaker had to improvise.",
-    "translation_tr": "Mikrofon bozulunca konuşmacı doğaçlama yapmak zorunda kaldı.",
-    "definition_en": "Mikrofon bozulunca konuşmacı doğaçlama yapmak zorunda kaldı.",
+    "word": "improvise",
+    "translation_tr": "doğaçlama yapmak; eldeki imkanlarla çözmek",
+    "definition_en": "doğaçlama yapmak; eldeki imkanlarla çözmek",
     "example_sentences": [
       "When the microphone failed, the speaker had to improvise."
     ],
     "level": "B1"
   },
   {
-    "word": "I wrote a formal letter to the company.",
-    "translation_tr": "Şirkete resmî bir mektup yazdım.",
-    "definition_en": "Şirkete resmî bir mektup yazdım.",
+    "word": "letter",
+    "translation_tr": "mektup; resmî yazı",
+    "definition_en": "mektup; resmî yazı",
     "example_sentences": [
       "I wrote a formal letter to the company."
     ],
     "level": "B1"
   },
   {
-    "word": "Please contact us for further information.",
-    "translation_tr": "Daha fazla bilgi için lütfen bizimle iletişime geçin.",
-    "definition_en": "Daha fazla bilgi için lütfen bizimle iletişime geçin.",
+    "word": "further",
+    "translation_tr": "daha fazla; ayrıca; ileri",
+    "definition_en": "daha fazla; ayrıca; ileri",
     "example_sentences": [
       "Please contact us for further information."
     ],
     "level": "B1"
   },
   {
-    "word": "Your signature must match the one on your ID.",
-    "translation_tr": "İmzan kimliğindeki imza ile aynı olmalıdır.",
-    "definition_en": "İmzan kimliğindeki imza ile aynı olmalıdır.",
+    "word": "signature",
+    "translation_tr": "imza",
+    "definition_en": "imza",
     "example_sentences": [
       "Your signature must match the one on your ID."
     ],
     "level": "B1"
   },
   {
-    "word": "Yours faithfully is common in formal letters.",
-    "translation_tr": "'Yours faithfully' resmî mektuplarda yaygındır.",
-    "definition_en": "'Yours faithfully' resmî mektuplarda yaygındır.",
+    "word": "faithfully",
+    "translation_tr": "saygılarımla (resmî mektup kapanışı)",
+    "definition_en": "saygılarımla (resmî mektup kapanışı)",
     "example_sentences": [
       "Yours faithfully is common in formal letters."
     ],
     "level": "B1"
   },
   {
-    "word": "There is a limit on cash withdrawal each day.",
-    "translation_tr": "Her gün için para çekme sınırı vardır.",
-    "definition_en": "Her gün için para çekme sınırı vardır.",
+    "word": "withdrawal",
+    "translation_tr": "para çekme",
+    "definition_en": "para çekme",
     "example_sentences": [
       "There is a limit on cash withdrawal each day."
     ],
     "level": "B1"
   },
   {
-    "word": "The card has no annual charge in the first year.",
-    "translation_tr": "Kartın ilk yılında yıllık ücret yok.",
-    "definition_en": "Kartın ilk yılında yıllık ücret yok.",
+    "word": "annual charge",
+    "translation_tr": "yıllık ücret",
+    "definition_en": "yıllık ücret",
     "example_sentences": [
       "The card has no annual charge in the first year."
     ],
     "level": "B1"
   },
   {
-    "word": "You need to pay a deposit before moving in.",
-    "translation_tr": "Taşınmadan önce depozito ödemen gerekiyor.",
-    "definition_en": "Taşınmadan önce depozito ödemen gerekiyor.",
+    "word": "deposit",
+    "translation_tr": "para yatırma; depozito",
+    "definition_en": "para yatırma; depozito",
     "example_sentences": [
       "You need to pay a deposit before moving in."
     ],
     "level": "B1"
   },
   {
-    "word": "Be careful not to go into overdraft.",
-    "translation_tr": "Eksi bakiyeye düşmemeye dikkat et.",
-    "definition_en": "Eksi bakiyeye düşmemeye dikkat et.",
+    "word": "overdraft",
+    "translation_tr": "ek hesap; eksi bakiye",
+    "definition_en": "ek hesap; eksi bakiye",
     "example_sentences": [
       "Be careful not to go into overdraft."
     ],
     "level": "B1"
   },
   {
-    "word": "We are out of cash, so I need to use my card.",
-    "translation_tr": "Nakit paramız bitti, bu yüzden kartımı kullanmam gerekiyor.",
-    "definition_en": "Nakit paramız bitti, bu yüzden kartımı kullanmam gerekiyor.",
+    "word": "out of",
+    "translation_tr": "-sız; dışında; bitti",
+    "definition_en": "-sız; dışında; bitti",
     "example_sentences": [
       "We are out of cash, so I need to use my card."
     ],
     "level": "B1"
   },
   {
-    "word": "The account offers a debit card as well as online banking.",
-    "translation_tr": "Hesap, banka kartının yanı sıra internet bankacılığı da sunuyor.",
-    "definition_en": "Hesap, banka kartının yanı sıra internet bankacılığı da sunuyor.",
+    "word": "as well as",
+    "translation_tr": "yanı sıra; ayrıca",
+    "definition_en": "yanı sıra; ayrıca",
     "example_sentences": [
       "The account offers a debit card as well as online banking."
     ],
     "level": "B1"
   },
   {
-    "word": "Damaged goods can be returned to the store.",
-    "translation_tr": "Hasarlı ürünler mağazaya iade edilebilir.",
-    "definition_en": "Hasarlı ürünler mağazaya iade edilebilir.",
+    "word": "goods",
+    "translation_tr": "mallar; ürünler",
+    "definition_en": "mallar; ürünler",
     "example_sentences": [
       "Damaged goods can be returned to the store."
     ],
     "level": "B1"
   },
   {
-    "word": "This savings account pays interest every month.",
-    "translation_tr": "Bu birikim hesabı her ay faiz ödüyor.",
-    "definition_en": "Bu birikim hesabı her ay faiz ödüyor.",
+    "word": "interest",
+    "translation_tr": "faiz; ilgi",
+    "definition_en": "faiz; ilgi",
     "example_sentences": [
       "This savings account pays interest every month."
     ],
     "level": "B1"
   },
   {
-    "word": "Your card was temporarily blocked for security reasons.",
-    "translation_tr": "Kartınız güvenlik nedeniyle geçici olarak bloke edildi.",
-    "definition_en": "Kartınız güvenlik nedeniyle geçici olarak bloke edildi.",
+    "word": "temporarily",
+    "translation_tr": "geçici olarak",
+    "definition_en": "geçici olarak",
     "example_sentences": [
       "Your card was temporarily blocked for security reasons."
     ],
     "level": "B1"
   },
   {
-    "word": "Large sums of money should be transferred carefully.",
-    "translation_tr": "Büyük meblağlar dikkatli şekilde transfer edilmelidir.",
-    "definition_en": "Büyük meblağlar dikkatli şekilde transfer edilmelidir.",
+    "word": "sums",
+    "translation_tr": "meblağlar; tutarlar",
+    "definition_en": "meblağlar; tutarlar",
     "example_sentences": [
       "Large sums of money should be transferred carefully."
     ],
     "level": "B1"
   },
   {
-    "word": "The electricity bill has already been paid.",
-    "translation_tr": "Elektrik faturası zaten ödendi.",
-    "definition_en": "Elektrik faturası zaten ödendi.",
+    "word": "paid",
+    "translation_tr": "ödenmiş",
+    "definition_en": "ödenmiş",
     "example_sentences": [
       "The electricity bill has already been paid."
     ],
     "level": "B1"
   },
   {
-    "word": "Keep valuable items out of sight.",
-    "translation_tr": "Değerli eşyaları görünmeyecek yerde tut.",
-    "definition_en": "Değerli eşyaları görünmeyecek yerde tut.",
+    "word": "valuable",
+    "translation_tr": "değerli",
+    "definition_en": "değerli",
     "example_sentences": [
       "Keep valuable items out of sight."
     ],
     "level": "B1"
   },
   {
-    "word": "My salary is paid into my current account.",
-    "translation_tr": "Maaşım vadesiz hesabıma yatırılıyor.",
-    "definition_en": "Maaşım vadesiz hesabıma yatırılıyor.",
+    "word": "current account",
+    "translation_tr": "vadesiz hesap; cari hesap",
+    "definition_en": "vadesiz hesap; cari hesap",
     "example_sentences": [
       "My salary is paid into my current account."
     ],
     "level": "B1"
   },
   {
-    "word": "The machine accepts small denominations only.",
-    "translation_tr": "Makine yalnızca küçük kupürleri kabul ediyor.",
-    "definition_en": "Makine yalnızca küçük kupürleri kabul ediyor.",
+    "word": "denominations",
+    "translation_tr": "kupürler",
+    "definition_en": "kupürler",
     "example_sentences": [
       "The machine accepts small denominations only."
     ],
     "level": "B1"
   },
   {
-    "word": "You can check your balance on the app.",
-    "translation_tr": "Bakiyeni uygulamadan kontrol edebilirsin.",
-    "definition_en": "Bakiyeni uygulamadan kontrol edebilirsin.",
+    "word": "balance",
+    "translation_tr": "bakiye",
+    "definition_en": "bakiye",
     "example_sentences": [
       "You can check your balance on the app."
     ],
     "level": "B1"
   },
   {
-    "word": "Please keep the receipt in case you need a refund.",
-    "translation_tr": "İade gerekirse diye lütfen fişi saklayın.",
-    "definition_en": "İade gerekirse diye lütfen fişi saklayın.",
+    "word": "receipt",
+    "translation_tr": "fiş; makbuz",
+    "definition_en": "fiş; makbuz",
     "example_sentences": [
       "Please keep the receipt in case you need a refund."
     ],
     "level": "B1"
   },
   {
-    "word": "Observe your surroundings before using an ATM.",
-    "translation_tr": "ATM kullanmadan önce çevreni gözlemle.",
-    "definition_en": "ATM kullanmadan önce çevreni gözlemle.",
+    "word": "observe",
+    "translation_tr": "gözlemlemek; dikkat etmek",
+    "definition_en": "gözlemlemek; dikkat etmek",
     "example_sentences": [
       "Observe your surroundings before using an ATM."
     ],
     "level": "B1"
   },
   {
-    "word": "He checked his surroundings before opening his wallet.",
-    "translation_tr": "Cüzdanını açmadan önce etrafını kontrol etti.",
-    "definition_en": "Cüzdanını açmadan önce etrafını kontrol etti.",
+    "word": "surroundings",
+    "translation_tr": "çevre; etraf",
+    "definition_en": "çevre; etraf",
     "example_sentences": [
       "He checked his surroundings before opening his wallet."
     ],
     "level": "B1"
   },
   {
-    "word": "Avoid carrying large sums of cash at night.",
-    "translation_tr": "Gece büyük miktarda nakit taşımaktan kaçın.",
-    "definition_en": "Gece büyük miktarda nakit taşımaktan kaçın.",
+    "word": "avoid",
+    "translation_tr": "kaçınmak; sakınmak",
+    "definition_en": "kaçınmak; sakınmak",
     "example_sentences": [
       "Avoid carrying large sums of cash at night."
     ],
     "level": "B1"
   },
   {
-    "word": "The entrance was poorly lit after dark.",
-    "translation_tr": "Hava karardıktan sonra giriş yetersiz aydınlatılmıştı.",
-    "definition_en": "Hava karardıktan sonra giriş yetersiz aydınlatılmıştı.",
+    "word": "poorly",
+    "translation_tr": "kötü şekilde",
+    "definition_en": "kötü şekilde",
     "example_sentences": [
       "The entrance was poorly lit after dark."
     ],
     "level": "B1"
   },
   {
-    "word": "Choose a well-lit street when walking alone.",
-    "translation_tr": "Yalnız yürürken iyi aydınlatılmış bir sokak seç.",
-    "definition_en": "Yalnız yürürken iyi aydınlatılmış bir sokak seç.",
+    "word": "lit",
+    "translation_tr": "aydınlatılmış",
+    "definition_en": "aydınlatılmış",
     "example_sentences": [
       "Choose a well-lit street when walking alone."
     ],
     "level": "B1"
   },
   {
-    "word": "The enclosed car park felt too isolated.",
-    "translation_tr": "Kapalı otopark fazla ıssız hissettirdi.",
-    "definition_en": "Kapalı otopark fazla ıssız hissettirdi.",
+    "word": "enclosed",
+    "translation_tr": "kapalı; çevrili",
+    "definition_en": "kapalı; çevrili",
     "example_sentences": [
       "The enclosed car park felt too isolated."
     ],
     "level": "B1"
   },
   {
-    "word": "She works for a local letting agency.",
-    "translation_tr": "Yerel bir kiralama ofisinde çalışıyor.",
-    "definition_en": "Yerel bir kiralama ofisinde çalışıyor.",
+    "word": "letting",
+    "translation_tr": "kiraya verme",
+    "definition_en": "kiraya verme",
     "example_sentences": [
       "She works for a local letting agency."
     ],
     "level": "B1"
   },
   {
-    "word": "Report suspicious behavior immediately.",
-    "translation_tr": "Şüpheli davranışları hemen bildir.",
-    "definition_en": "Şüpheli davranışları hemen bildir.",
+    "word": "suspicious",
+    "translation_tr": "şüpheli",
+    "definition_en": "şüpheli",
     "example_sentences": [
       "Report suspicious behavior immediately."
     ],
     "level": "B1"
   },
   {
-    "word": "Call the bank immediately if your card is stolen.",
-    "translation_tr": "Kartın çalınırsa bankayı hemen ara.",
-    "definition_en": "Kartın çalınırsa bankayı hemen ara.",
+    "word": "immediately",
+    "translation_tr": "hemen; derhal",
+    "definition_en": "hemen; derhal",
     "example_sentences": [
       "Call the bank immediately if your card is stolen."
     ],
     "level": "B1"
   },
   {
-    "word": "We met a financial consultant yesterday.",
-    "translation_tr": "Dün bir finans danışmanıyla görüştük.",
-    "definition_en": "Dün bir finans danışmanıyla görüştük.",
+    "word": "consultant",
+    "translation_tr": "danışman",
+    "definition_en": "danışman",
     "example_sentences": [
       "We met a financial consultant yesterday."
     ],
     "level": "B1"
   },
   {
-    "word": "Property can be a long-term investment.",
-    "translation_tr": "Gayrimenkul uzun vadeli bir yatırım olabilir.",
-    "definition_en": "Gayrimenkul uzun vadeli bir yatırım olabilir.",
+    "word": "investment",
+    "translation_tr": "yatırım",
+    "definition_en": "yatırım",
     "example_sentences": [
       "Property can be a long-term investment."
     ],
     "level": "B1"
   },
   {
-    "word": "The bank asked him to list all his assets.",
-    "translation_tr": "Banka ondan tüm varlıklarını listelemesini istedi.",
-    "definition_en": "Banka ondan tüm varlıklarını listelemesini istedi.",
+    "word": "assets",
+    "translation_tr": "varlıklar",
+    "definition_en": "varlıklar",
     "example_sentences": [
       "The bank asked him to list all his assets."
     ],
     "level": "B1"
   },
   {
-    "word": "The company wants to increase its sales this year.",
-    "translation_tr": "Şirket bu yıl satışlarını artırmak istiyor.",
-    "definition_en": "Şirket bu yıl satışlarını artırmak istiyor.",
+    "word": "increase",
+    "translation_tr": "artırmak; artış",
+    "definition_en": "artırmak; artış",
     "example_sentences": [
       "The company wants to increase its sales this year."
     ],
     "level": "B1"
   },
   {
-    "word": "A broker can act as an agent for the buyer.",
-    "translation_tr": "Bir komisyoncu alıcı için aracı olarak hareket edebilir.",
-    "definition_en": "Bir komisyoncu alıcı için aracı olarak hareket edebilir.",
+    "word": "act as an agent",
+    "translation_tr": "aracı olarak hareket etmek",
+    "definition_en": "aracı olarak hareket etmek",
     "example_sentences": [
       "A broker can act as an agent for the buyer."
     ],
     "level": "B1"
   },
   {
-    "word": "She is responsible for handling customer complaints.",
-    "translation_tr": "Müşteri şikâyetlerini ele almaktan o sorumlu.",
-    "definition_en": "Müşteri şikâyetlerini ele almaktan o sorumlu.",
+    "word": "handling",
+    "translation_tr": "ele alma; yönetme",
+    "definition_en": "ele alma; yönetme",
     "example_sentences": [
       "She is responsible for handling customer complaints."
     ],
     "level": "B1"
   },
   {
-    "word": "Please let us know if you have any concerns.",
-    "translation_tr": "Herhangi bir endişeniz varsa lütfen bize bildirin.",
-    "definition_en": "Herhangi bir endişeniz varsa lütfen bize bildirin.",
+    "word": "concerns",
+    "translation_tr": "kaygılar; endişeler",
+    "definition_en": "kaygılar; endişeler",
     "example_sentences": [
       "Please let us know if you have any concerns."
     ],
     "level": "B1"
   },
   {
-    "word": "Patience and honesty are important qualities.",
-    "translation_tr": "Sabır ve dürüstlük önemli niteliklerdir.",
-    "definition_en": "Sabır ve dürüstlük önemli niteliklerdir.",
+    "word": "qualities",
+    "translation_tr": "nitelikler; özellikler",
+    "definition_en": "nitelikler; özellikler",
     "example_sentences": [
       "Patience and honesty are important qualities."
     ],
     "level": "B1"
   },
   {
-    "word": "The candidate has strong communication skills.",
-    "translation_tr": "Adayın güçlü iletişim becerileri var.",
-    "definition_en": "Adayın güçlü iletişim becerileri var.",
+    "word": "candidate",
+    "translation_tr": "aday",
+    "definition_en": "aday",
     "example_sentences": [
       "The candidate has strong communication skills."
     ],
     "level": "B1"
   },
   {
-    "word": "Do you have sufficient experience for the role?",
-    "translation_tr": "Bu rol için yeterli deneyimin var mı?",
-    "definition_en": "Bu rol için yeterli deneyimin var mı?",
+    "word": "sufficient",
+    "translation_tr": "yeterli",
+    "definition_en": "yeterli",
     "example_sentences": [
       "Do you have sufficient experience for the role?"
     ],
     "level": "B1"
   },
   {
-    "word": "This is an effective way to reduce costs.",
-    "translation_tr": "Bu, maliyetleri azaltmanın etkili bir yoludur.",
-    "definition_en": "Bu, maliyetleri azaltmanın etkili bir yoludur.",
+    "word": "effective",
+    "translation_tr": "etkili",
+    "definition_en": "etkili",
     "example_sentences": [
       "This is an effective way to reduce costs."
     ],
     "level": "B1"
   },
   {
-    "word": "The position was advertised online.",
-    "translation_tr": "Pozisyon internette ilan edildi.",
-    "definition_en": "Pozisyon internette ilan edildi.",
+    "word": "advertised",
+    "translation_tr": "ilan edilmiş; reklamı yapılmış",
+    "definition_en": "ilan edilmiş; reklamı yapılmış",
     "example_sentences": [
       "The position was advertised online."
     ],
     "level": "B1"
   },
   {
-    "word": "Your expenses should not exceed your income.",
-    "translation_tr": "Giderlerin gelirini aşmamalı.",
-    "definition_en": "Giderlerin gelirini aşmamalı.",
+    "word": "exceed",
+    "translation_tr": "aşmak",
+    "definition_en": "aşmak",
     "example_sentences": [
       "Your expenses should not exceed your income."
     ],
     "level": "B1"
   },
   {
-    "word": "Please give me a brief summary of the article.",
-    "translation_tr": "Lütfen bana makalenin kısa bir özetini ver.",
-    "definition_en": "Lütfen bana makalenin kısa bir özetini ver.",
+    "word": "brief",
+    "translation_tr": "kısa; öz",
+    "definition_en": "kısa; öz",
     "example_sentences": [
       "Please give me a brief summary of the article."
     ],
     "level": "B1"
   },
   {
-    "word": "Apart from rent, what other costs do you pay?",
-    "translation_tr": "Kira dışında başka hangi masrafları ödüyorsun?",
-    "definition_en": "Kira dışında başka hangi masrafları ödüyorsun?",
+    "word": "apart",
+    "translation_tr": "ayrı; dışında",
+    "definition_en": "ayrı; dışında",
     "example_sentences": [
       "Apart from rent, what other costs do you pay?"
     ],
     "level": "B1"
   },
   {
-    "word": "This section contains useful banking terms.",
-    "translation_tr": "Bu bölüm faydalı bankacılık terimleri içerir.",
-    "definition_en": "Bu bölüm faydalı bankacılık terimleri içerir.",
+    "word": "contains",
+    "translation_tr": "içerir",
+    "definition_en": "içerir",
     "example_sentences": [
       "This section contains useful banking terms."
     ],
     "level": "B1"
   },
   {
-    "word": "Read the grammar section carefully.",
-    "translation_tr": "Dil bilgisi bölümünü dikkatle oku.",
-    "definition_en": "Dil bilgisi bölümünü dikkatle oku.",
+    "word": "section",
+    "translation_tr": "bölüm",
+    "definition_en": "bölüm",
     "example_sentences": [
       "Read the grammar section carefully."
     ],
     "level": "B1"
   },
   {
-    "word": "Please include only relevant information.",
-    "translation_tr": "Lütfen yalnızca ilgili bilgileri ekleyin.",
-    "definition_en": "Lütfen yalnızca ilgili bilgileri ekleyin.",
+    "word": "relevant",
+    "translation_tr": "ilgili; alakalı",
+    "definition_en": "ilgili; alakalı",
     "example_sentences": [
       "Please include only relevant information."
     ],
     "level": "B1"
   },
   {
-    "word": "I would rather pay by card than in cash.",
-    "translation_tr": "Nakit yerine kartla ödemeyi tercih ederim.",
-    "definition_en": "Nakit yerine kartla ödemeyi tercih ederim.",
+    "word": "rather",
+    "translation_tr": "oldukça; daha çok",
+    "definition_en": "oldukça; daha çok",
     "example_sentences": [
       "I would rather pay by card than in cash."
     ],
     "level": "B1"
   },
   {
-    "word": "Transport is one of my biggest monthly expenses.",
-    "translation_tr": "Ulaşım aylık en büyük giderlerimden biri.",
-    "definition_en": "Ulaşım aylık en büyük giderlerimden biri.",
+    "word": "expenses",
+    "translation_tr": "giderler",
+    "definition_en": "giderler",
     "example_sentences": [
       "Transport is one of my biggest monthly expenses."
     ],
     "level": "B1"
   },
   {
-    "word": "We looked at each individual cost separately.",
-    "translation_tr": "Her bir maliyete ayrı ayrı baktık.",
-    "definition_en": "Her bir maliyete ayrı ayrı baktık.",
+    "word": "individual",
+    "translation_tr": "bireysel; tek tek",
+    "definition_en": "bireysel; tek tek",
     "example_sentences": [
       "We looked at each individual cost separately."
     ],
     "level": "B1"
   },
   {
-    "word": "Utility bills are usually higher in winter.",
-    "translation_tr": "Fatura giderleri genelde kışın daha yüksek olur.",
-    "definition_en": "Fatura giderleri genelde kışın daha yüksek olur.",
+    "word": "utility",
+    "translation_tr": "fatura hizmeti; kamu hizmeti; fayda",
+    "definition_en": "fatura hizmeti; kamu hizmeti; fayda",
     "example_sentences": [
       "Utility bills are usually higher in winter."
     ],
     "level": "B1"
   },
   {
-    "word": "The budget was based on last month's spending.",
-    "translation_tr": "Bütçe geçen ayın harcamalarına dayanarak hazırlandı.",
-    "definition_en": "Bütçe geçen ayın harcamalarına dayanarak hazırlandı.",
+    "word": "based on",
+    "translation_tr": "-e dayanarak; dayalı olarak",
+    "definition_en": "-e dayanarak; dayalı olarak",
     "example_sentences": [
       "The budget was based on last month's spending."
     ],
     "level": "B1"
   },
   {
-    "word": "Public transportation is cheaper than driving.",
-    "translation_tr": "Toplu taşıma araba kullanmaktan daha ucuzdur.",
-    "definition_en": "Toplu taşıma araba kullanmaktan daha ucuzdur.",
+    "word": "transportation",
+    "translation_tr": "ulaşım",
+    "definition_en": "ulaşım",
     "example_sentences": [
       "Public transportation is cheaper than driving."
     ],
     "level": "B1"
   },
   {
-    "word": "She wants to regain control of her finances.",
-    "translation_tr": "Mali durumunun kontrolünü yeniden kazanmak istiyor.",
-    "definition_en": "Mali durumunun kontrolünü yeniden kazanmak istiyor.",
+    "word": "regain",
+    "translation_tr": "yeniden kazanmak",
+    "definition_en": "yeniden kazanmak",
     "example_sentences": [
       "She wants to regain control of her finances."
     ],
     "level": "B1"
   },
   {
-    "word": "We need to cut spending in several areas.",
-    "translation_tr": "Birkaç alanda harcamayı azaltmamız gerekiyor.",
-    "definition_en": "Birkaç alanda harcamayı azaltmamız gerekiyor.",
+    "word": "areas",
+    "translation_tr": "alanlar",
+    "definition_en": "alanlar",
     "example_sentences": [
       "We need to cut spending in several areas."
     ],
     "level": "B1"
   },
   {
-    "word": "He is trying to pay off his debts.",
-    "translation_tr": "Borçlarını kapatmaya çalışıyor.",
-    "definition_en": "Borçlarını kapatmaya çalışıyor.",
+    "word": "debts",
+    "translation_tr": "borçlar",
+    "definition_en": "borçlar",
     "example_sentences": [
       "He is trying to pay off his debts."
     ],
     "level": "B1"
   },
   {
-    "word": "It is wise to save early for retirement.",
-    "translation_tr": "Emeklilik için erken birikim yapmak akıllıcadır.",
-    "definition_en": "Emeklilik için erken birikim yapmak akıllıcadır.",
+    "word": "retirement",
+    "translation_tr": "emeklilik",
+    "definition_en": "emeklilik",
     "example_sentences": [
       "It is wise to save early for retirement."
     ],
     "level": "B1"
   },
   {
-    "word": "She pays into a retirement fund every month.",
-    "translation_tr": "Her ay bir emeklilik fonuna ödeme yapıyor.",
-    "definition_en": "Her ay bir emeklilik fonuna ödeme yapıyor.",
+    "word": "fund",
+    "translation_tr": "fon",
+    "definition_en": "fon",
     "example_sentences": [
       "She pays into a retirement fund every month."
     ],
     "level": "B1"
   },
   {
-    "word": "Allocating money to savings is a good habit.",
-    "translation_tr": "Tasarrufa para ayırmak iyi bir alışkanlıktır.",
-    "definition_en": "Tasarrufa para ayırmak iyi bir alışkanlıktır.",
+    "word": "allocating",
+    "translation_tr": "pay ayırma; tahsis etme",
+    "definition_en": "pay ayırma; tahsis etme",
     "example_sentences": [
       "Allocating money to savings is a good habit."
     ],
     "level": "B1"
   },
   {
-    "word": "Food prices vary from store to store.",
-    "translation_tr": "Yiyecek fiyatları mağazadan mağazaya değişir.",
-    "definition_en": "Yiyecek fiyatları mağazadan mağazaya değişir.",
+    "word": "vary",
+    "translation_tr": "değişmek; farklılık göstermek",
+    "definition_en": "değişmek; farklılık göstermek",
     "example_sentences": [
       "Food prices vary from store to store."
     ],
     "level": "B1"
   },
   {
-    "word": "Groceries take a large part of our weekly budget.",
-    "translation_tr": "Market alışverişi haftalık bütçemizin büyük bir kısmını alıyor.",
-    "definition_en": "Market alışverişi haftalık bütçemizin büyük bir kısmını alıyor.",
-    "example_sentences": [
-      "Groceries take a large part of our weekly budget."
-    ],
-    "level": "B1"
-  },
-  {
-    "word": "Write down rent, bills, groceries, etc. in your planner.",
-    "translation_tr": "Planlayıcına kira, faturalar, market alışverişi vb. yaz.",
-    "definition_en": "Planlayıcına kira, faturalar, market alışverişi vb. yaz.",
+    "word": "etc.",
+    "translation_tr": "vesaire",
+    "definition_en": "vesaire",
     "example_sentences": [
       "Write down rent, bills, groceries, etc. in your planner."
     ],
     "level": "B1"
   },
   {
-    "word": "I pay my bills online at the end of the month.",
-    "translation_tr": "Ayın sonunda faturalarımı internetten ödüyorum.",
-    "definition_en": "Ayın sonunda faturalarımı internetten ödüyorum.",
+    "word": "bills",
+    "translation_tr": "faturalar",
+    "definition_en": "faturalar",
     "example_sentences": [
       "I pay my bills online at the end of the month."
     ],
     "level": "B1"
   },
   {
-    "word": "Streaming subscriptions can add up quickly.",
-    "translation_tr": "Yayın abonelikleri hızla birikebilir.",
-    "definition_en": "Yayın abonelikleri hızla birikebilir.",
+    "word": "subscriptions",
+    "translation_tr": "abonelikler",
+    "definition_en": "abonelikler",
     "example_sentences": [
       "Streaming subscriptions can add up quickly."
     ],
     "level": "B1"
   },
   {
-    "word": "Put your expenses into clear categories.",
-    "translation_tr": "Giderlerini net kategorilere ayır.",
-    "definition_en": "Giderlerini net kategorilere ayır.",
+    "word": "into",
+    "translation_tr": "içine; -e; haline",
+    "definition_en": "içine; -e; haline",
     "example_sentences": [
       "Put your expenses into clear categories."
     ],
     "level": "B1"
   },
   {
-    "word": "Centralized payments improved efficiency.",
-    "translation_tr": "Merkezileştirilmiş ödemeler verimliliği artırdı.",
-    "definition_en": "Merkezileştirilmiş ödemeler verimliliği artırdı.",
+    "word": "efficiency",
+    "translation_tr": "verimlilik",
+    "definition_en": "verimlilik",
     "example_sentences": [
       "Centralized payments improved efficiency."
     ],
     "level": "B1"
   },
   {
-    "word": "A monthly budget helps you avoid debt.",
-    "translation_tr": "Aylık bir bütçe borçtan kaçınmana yardımcı olur.",
-    "definition_en": "Aylık bir bütçe borçtan kaçınmana yardımcı olur.",
+    "word": "budget",
+    "translation_tr": "bütçe",
+    "definition_en": "bütçe",
     "example_sentences": [
       "A monthly budget helps you avoid debt."
     ],
     "level": "B1"
   },
   {
-    "word": "We need to make further cuts to our spending.",
-    "translation_tr": "Harcamalarımızda daha fazla kesinti yapmamız gerekiyor.",
-    "definition_en": "Harcamalarımızda daha fazla kesinti yapmamız gerekiyor.",
-    "example_sentences": [
-      "We need to make further cuts to our spending."
-    ],
-    "level": "B1"
-  },
-  {
-    "word": "I have an appointment with the bank consultant tomorrow.",
-    "translation_tr": "Yarın banka danışmanıyla bir randevum var.",
-    "definition_en": "Yarın banka danışmanıyla bir randevum var.",
+    "word": "appointment",
+    "translation_tr": "randevu",
+    "definition_en": "randevu",
     "example_sentences": [
       "I have an appointment with the bank consultant tomorrow."
     ],
     "level": "B1"
   },
   {
-    "word": "You should review your budget regularly.",
-    "translation_tr": "Bütçeni düzenli olarak gözden geçirmelisin.",
-    "definition_en": "Bütçeni düzenli olarak gözden geçirmelisin.",
+    "word": "regularly",
+    "translation_tr": "düzenli olarak",
+    "definition_en": "düzenli olarak",
     "example_sentences": [
       "You should review your budget regularly."
     ],
     "level": "B1"
   },
   {
-    "word": "The company wants to establish a new branch.",
-    "translation_tr": "Şirket yeni bir şube kurmak istiyor.",
-    "definition_en": "Şirket yeni bir şube kurmak istiyor.",
+    "word": "establish",
+    "translation_tr": "kurmak; oluşturmak",
+    "definition_en": "kurmak; oluşturmak",
     "example_sentences": [
       "The company wants to establish a new branch."
     ],
     "level": "B1"
   },
   {
-    "word": "She has expertise in investment planning.",
-    "translation_tr": "Yatırım planlamasında uzmanlığı var.",
-    "definition_en": "Yatırım planlamasında uzmanlığı var.",
+    "word": "expertise",
+    "translation_tr": "uzmanlık",
+    "definition_en": "uzmanlık",
     "example_sentences": [
       "She has expertise in investment planning."
     ],
     "level": "B1"
   },
   {
-    "word": "New problems may emerge during the project.",
-    "translation_tr": "Proje sırasında yeni sorunlar ortaya çıkabilir.",
-    "definition_en": "Proje sırasında yeni sorunlar ortaya çıkabilir.",
+    "word": "emerge",
+    "translation_tr": "ortaya çıkmak",
+    "definition_en": "ortaya çıkmak",
     "example_sentences": [
       "New problems may emerge during the project."
     ],
     "level": "B1"
   },
   {
-    "word": "I noticed an extra charge on my statement.",
-    "translation_tr": "Ekstremde fazladan bir ücret fark ettim.",
-    "definition_en": "Ekstremde fazladan bir ücret fark ettim.",
+    "word": "noticed",
+    "translation_tr": "fark etmek",
+    "definition_en": "fark etmek",
     "example_sentences": [
       "I noticed an extra charge on my statement."
     ],
     "level": "B1"
   },
   {
-    "word": "Please bring your ID to the appointment.",
-    "translation_tr": "Lütfen randevuya kimliğini getir.",
-    "definition_en": "Lütfen randevuya kimliğini getir.",
+    "word": "bring",
+    "translation_tr": "getirmek",
+    "definition_en": "getirmek",
     "example_sentences": [
       "Please bring your ID to the appointment."
     ],
     "level": "B1"
   },
   {
-    "word": "Being organized makes budgeting easier.",
-    "translation_tr": "Düzenli olmak bütçe yapmayı kolaylaştırır.",
-    "definition_en": "Düzenli olmak bütçe yapmayı kolaylaştırır.",
+    "word": "being",
+    "translation_tr": "olma; olarak",
+    "definition_en": "olma; olarak",
     "example_sentences": [
       "Being organized makes budgeting easier."
     ],
     "level": "B1"
   },
   {
-    "word": "The company uses a centralized billing system.",
-    "translation_tr": "Şirket merkezileştirilmiş bir faturalama sistemi kullanıyor.",
-    "definition_en": "Şirket merkezileştirilmiş bir faturalama sistemi kullanıyor.",
+    "word": "centralized",
+    "translation_tr": "merkezileştirilmiş",
+    "definition_en": "merkezileştirilmiş",
     "example_sentences": [
       "The company uses a centralized billing system."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "consider",
+    "translation_tr": "düşünmek; aklında bulundurmak; göz önünde bulundurmak; dikkate almak",
+    "definition_en": "to think about something carefully before deciding",
+    "example_sentences": [
+      "You should consider all the risks before you invest."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "conversation",
+    "translation_tr": "sohbet; konuşma",
+    "definition_en": "an informal talk between people",
+    "example_sentences": [
+      "We had a long conversation about our plans for the summer."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "foundations",
+    "translation_tr": "temeller; temel ilkeler",
+    "definition_en": "basic ideas or principles that something is based on",
+    "example_sentences": [
+      "Strong vocabulary is one of the foundations of fluent English."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "edge",
+    "translation_tr": "uç; kenar; avantaj (an edge)",
+    "definition_en": "the outer limit of an object; or a slight advantage",
+    "example_sentences": [
+      "Be careful — that knife has a very sharp edge."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "case",
+    "translation_tr": "vaka; durum; dava; kutu",
+    "definition_en": "a particular situation or example",
+    "example_sentences": [
+      "In this case, we should wait until we have more information."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "concern",
+    "translation_tr": "endişe; kaygı; ilgilendirmek (fiil)",
+    "definition_en": "a worry; or to worry someone",
+    "example_sentences": [
+      "My main concern is whether we can finish the project on time."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "privacy",
+    "translation_tr": "gizlilik; mahremiyet",
+    "definition_en": "the state of being free from public attention",
+    "example_sentences": [
+      "Please respect my privacy and do not share my phone number."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "policy",
+    "translation_tr": "politika; kural; ilke",
+    "definition_en": "a set of rules or plans used by a company or government",
+    "example_sentences": [
+      "Our company has a clear policy on remote work."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "coarse",
+    "translation_tr": "kaba; pürüzlü (dokuma)",
+    "definition_en": "rough or coarse in texture; not fine or polite",
+    "example_sentences": [
+      "The sand on this beach feels coarse under your feet."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "capabilities",
+    "translation_tr": "yetenekler; kabiliyetler; olanaklar",
+    "definition_en": "the abilities or features that someone or something has",
+    "example_sentences": [
+      "The new software has powerful capabilities for data analysis."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "context",
+    "translation_tr": "bağlam; bağlam içinde anlam",
+    "definition_en": "the situation or text around a word that helps explain it",
+    "example_sentences": [
+      "You need to understand the word in context to use it correctly."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "entire",
+    "translation_tr": "tüm; bütün",
+    "definition_en": "whole; with nothing left out",
+    "example_sentences": [
+      "She read the entire book in one weekend."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "provider",
+    "translation_tr": "sağlayıcı; (internet) operatör",
+    "definition_en": "a company or person that supplies a service",
+    "example_sentences": [
+      "We switched to a cheaper internet provider last year."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "fetch",
+    "translation_tr": "gidip getirmek; çekmek (veri)",
+    "definition_en": "to go and bring back; or to retrieve data",
+    "example_sentences": [
+      "The dog ran across the field to fetch the ball."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "less",
+    "translation_tr": "daha az",
+    "definition_en": "a smaller amount (uncountable)",
+    "example_sentences": [
+      "We should use less sugar in this recipe."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "since",
+    "translation_tr": "-den beri; çünkü",
+    "definition_en": "from a time in the past until now; or because",
+    "example_sentences": [
+      "I haven't seen her since Monday."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "pre-loaded",
+    "translation_tr": "önceden yüklenmiş",
+    "definition_en": "already installed or loaded before use",
+    "example_sentences": [
+      "The phone comes pre-loaded with a few useful apps."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "more often",
+    "translation_tr": "daha sık",
+    "definition_en": "more frequently",
+    "example_sentences": [
+      "You should call your grandparents more often."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "snippets",
+    "translation_tr": "kısa parçalar; kod parçacıkları",
+    "definition_en": "small pieces of text or code",
+    "example_sentences": [
+      "She copied a few code snippets from the documentation."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "inside",
+    "translation_tr": "içinde; içeride",
+    "definition_en": "in or within something",
+    "example_sentences": [
+      "The keys are inside the top drawer."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "instead",
+    "translation_tr": "bunun yerine; yerine",
+    "definition_en": "in place of someone or something",
+    "example_sentences": [
+      "Let's take the train instead of driving."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "visualizations",
+    "translation_tr": "görselleştirmeler",
+    "definition_en": "charts or graphs that show data visually",
+    "example_sentences": [
+      "The report includes clear visualizations of last year's sales."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "execution",
+    "translation_tr": "yürütme; çalıştırma; infaz",
+    "definition_en": "the process of carrying out a plan or task",
+    "example_sentences": [
+      "The execution of the plan went smoothly from start to finish."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "egress",
+    "translation_tr": "çıkış; (ağ) giden trafik",
+    "definition_en": "the action of going out; exit; outbound network traffic",
+    "example_sentences": [
+      "Fire egress routes must be clearly marked in every building."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "perform",
+    "translation_tr": "gerçekleştirmek; yapmak; performans göstermek",
+    "definition_en": "to do a task; to act or perform",
+    "example_sentences": [
+      "The team will perform better with more practice."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "moved",
+    "translation_tr": "taşındı; (moved) duygulandı",
+    "definition_en": "past of move — changed location or was emotionally touched",
+    "example_sentences": [
+      "We moved to a new apartment last month."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "deploy",
+    "translation_tr": "dağıtmak; yayınlamak; konuşlandırmak (yazılım)",
+    "definition_en": "to put software or troops into position for use",
+    "example_sentences": [
+      "They deploy the new version to production every Friday."
+    ],
+    "level": "B1"
+  },
+  {
+    "word": "passed",
+    "translation_tr": "geçmek; vermek; iletilmek (passed)",
+    "definition_en": "past of pass — succeeded, gave, or went past",
+    "example_sentences": [
+      "She passed the exam with a very high score."
     ],
     "level": "B1"
   }

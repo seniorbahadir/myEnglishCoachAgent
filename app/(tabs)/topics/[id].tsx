@@ -4,6 +4,10 @@ import { ScrollView, Text, View } from "react-native";
 import { useLocalSearchParams } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Screen } from "../../../src/components/Screen";
+import {
+  TopicModuleCard,
+  TopicQuestionsBlock,
+} from "../../../src/components/TopicDocumentContent";
 import { getTopicById } from "../../../src/content/topics";
 
 function splitExplanationAndQuestions(body: string): {
@@ -89,37 +93,6 @@ function parseQuestions(questionsText: string): string[] {
   return out;
 }
 
-function RichContent({ text }: { text: string }) {
-  const lines = text
-    .replace(/\r\n/g, "\n")
-    .split("\n")
-    .map((l) => l.trimEnd());
-
-  return (
-    <View>
-      {lines.map((line, i) => {
-        const t = line.trim();
-        if (!t) {
-          return <View key={i} style={{ height: 10 }} />;
-        }
-        if (t.startsWith("- ") || t.startsWith("• ")) {
-          return (
-            <View key={i} className="flex-row mb-1">
-              <Text className="text-primary mr-2 mt-[3px]">•</Text>
-              <Text className="text-white flex-1 leading-6">{t.slice(2)}</Text>
-            </View>
-          );
-        }
-        return (
-          <Text key={i} className="text-white leading-6 mb-2">
-            {t}
-          </Text>
-        );
-      })}
-    </View>
-  );
-}
-
 export default function TopicDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const topic = id ? getTopicById(id) : undefined;
@@ -151,19 +124,40 @@ export default function TopicDetailScreen() {
         showsVerticalScrollIndicator={false}
       >
         <LinearGradient
-          colors={["#1A1A24", "#0F0F14"]}
+          colors={["#252538", "#1A1A28", "#12121a"]}
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 1 }}
           style={{
             borderRadius: 16,
-            padding: 16,
+            padding: 18,
             borderWidth: 1,
-            borderColor: "#2A2A36",
+            borderColor: "#3D3D55",
           }}
         >
-          <Text className="text-white text-2xl font-bold">{topic.title}</Text>
-          <Text className="text-muted mt-1">
-            Konu anlatımı + ünite soruları
+          <View className="flex-row items-center mb-2">
+            <LinearGradient
+              colors={["#6C63FF", "#4B44CC"]}
+              style={{
+                paddingHorizontal: 10,
+                paddingVertical: 4,
+                borderRadius: 8,
+                marginRight: 10,
+              }}
+            >
+              <Text style={{ color: "#fff", fontSize: 11, fontWeight: "800" }}>
+                KONU
+              </Text>
+            </LinearGradient>
+            <Text className="text-muted text-xs flex-1">
+              Modül kartları · vurgulu okuma
+            </Text>
+          </View>
+          <Text className="text-white text-2xl font-bold leading-8">
+            {topic.title}
+          </Text>
+          <Text className="text-[#A0A0B8] mt-2 text-sm leading-5">
+            Her modül renkli şerit ve gradient kartta. Metinde çift yıldız ile
+            işaretlenen kısımlar kalın gösterilir.
           </Text>
         </LinearGradient>
 
@@ -173,41 +167,29 @@ export default function TopicDetailScreen() {
               <Animated.View
                 key={`${m.title}-${idx}`}
                 entering={FadeInDown.delay(idx * 60).duration(380)}
-                className="bg-surface border border-gray-800 rounded-card p-4 mb-3"
               >
-                <Text className="text-primary font-bold mb-2">{m.title}</Text>
-                <RichContent text={m.content} />
+                <TopicModuleCard
+                  title={m.title}
+                  content={m.content}
+                  index={idx}
+                />
               </Animated.View>
             ))
           ) : (
             <View className="bg-surface border border-gray-800 rounded-card p-4 mb-3">
-              <Text className="text-white">
-                İçerik formatı beklenmedik. Metin burada gösteriliyor.
+              <Text className="text-white mb-2">
+                İçerik formatı beklenmedik. Ham metin:
               </Text>
-              <RichContent text={topic.body} />
+              <Text className="text-muted text-sm whitespace-pre-wrap">
+                {topic.body}
+              </Text>
             </View>
           )}
         </View>
 
         {questions.length ? (
-          <Animated.View
-            entering={FadeInDown.delay(40).duration(380)}
-            className="bg-surface border border-gray-800 rounded-card p-4 mb-6 mt-2"
-          >
-            <Text className="text-white text-lg font-bold mb-3">
-              Ünite Soruları
-            </Text>
-            {questions.map((q, idx) => (
-              <View
-                key={idx}
-                className="bg-background/20 border border-gray-800 rounded-ui p-3 mb-3"
-              >
-                <Text className="text-primary font-semibold mb-1">
-                  {idx + 1}.
-                </Text>
-                <Text className="text-white leading-6">{q}</Text>
-              </View>
-            ))}
+          <Animated.View entering={FadeInDown.delay(40).duration(380)}>
+            <TopicQuestionsBlock questions={questions} accent="#6C63FF" />
           </Animated.View>
         ) : null}
       </ScrollView>
