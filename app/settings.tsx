@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Text, TextInput, View, ScrollView } from "react-native";
-import { Stack } from "expo-router";
+import { Stack, router } from "expo-router";
 import * as SecureStore from "expo-secure-store";
 import { Screen } from "../src/components/Screen";
 import { PrimaryButton } from "../src/components/PrimaryButton";
@@ -9,6 +9,7 @@ import { useUserStore } from "../src/stores/user";
 
 export default function SettingsScreen() {
   const setApiKeyStore = useUserStore((s) => s.setApiKey);
+  const logout = useUserStore((s) => s.logout);
   const [key, setKey] = useState("");
   const [saved, setSaved] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -65,6 +66,17 @@ export default function SettingsScreen() {
             <Text className="text-success mb-4">Kaydedildi.</Text>
           ) : null}
           <PrimaryButton title="Kaydet" onPress={() => void onSave()} />
+          <View className="h-6" />
+          <PrimaryButton
+            title="Çıkış yap"
+            variant="outline"
+            onPress={() => {
+              void (async () => {
+                await logout();
+                router.replace("/login");
+              })();
+            }}
+          />
         </Screen>
       </ScrollView>
     </>

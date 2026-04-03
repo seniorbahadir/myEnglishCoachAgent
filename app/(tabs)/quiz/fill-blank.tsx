@@ -10,12 +10,15 @@ import { generateFillBlank } from "../../../src/services/claude";
 import { recordQuizOutcome } from "../../../src/services/quiz-outcome";
 import { useQuizStore } from "../../../src/stores/quiz";
 import { useUserStore } from "../../../src/stores/user";
+import { AiGateBanner } from "../../../src/components/AiGateBanner";
+import { useAiAvailable } from "../../../src/hooks/useAiAvailable";
 import type { WordWithSrs } from "../../../src/types";
 import { buildOfflineCloze } from "../../../src/utils/cloze";
 import { levenshtein, normalizeAnswer } from "../../../src/utils/levenshtein";
 
 export default function FillBlankQuiz() {
   const apiKey = useUserStore((s) => s.apiKey);
+  const aiAvailable = useAiAvailable();
   const level = useUserStore((s) => s.level);
   const startSession = useQuizStore((s) => s.startSession);
   const queue = useQuizStore((s) => s.queue);
@@ -134,9 +137,10 @@ export default function FillBlankQuiz() {
 
   return (
     <Screen>
+      {!aiAvailable ? <AiGateBanner /> : null}
       {offline ? (
         <Text className="text-muted text-xs mb-2">
-          Offline / fallback — AI sentence unavailable.
+          API anahtarı yok veya ağ hatası — cümle çevrimdışı (AI’sız) üretildi.
         </Text>
       ) : null}
       <Text className="text-muted mb-2">

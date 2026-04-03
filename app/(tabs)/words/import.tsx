@@ -6,6 +6,8 @@ import { PrimaryButton } from "../../../src/components/PrimaryButton";
 import { extractWordsFromConversation } from "../../../src/services/claude";
 import { insertWord } from "../../../src/db/words";
 import { useUserStore } from "../../../src/stores/user";
+import { AiGateBanner } from "../../../src/components/AiGateBanner";
+import { useAiAvailable } from "../../../src/hooks/useAiAvailable";
 import type { GeneratedWordPayload } from "../../../src/types";
 
 export default function ImportWordsScreen() {
@@ -16,10 +18,11 @@ export default function ImportWordsScreen() {
   const [picked, setPicked] = useState<Set<number>>(new Set());
   const apiKey = useUserStore((s) => s.apiKey);
   const level = useUserStore((s) => s.level);
+  const aiAvailable = useAiAvailable();
 
   const onExtract = async () => {
     if (!apiKey) {
-      setError("Missing API key.");
+      setError("API anahtarı yok. Ayarlar’dan ekleyin.");
       return;
     }
     if (!text.trim()) return;
@@ -70,6 +73,7 @@ export default function ImportWordsScreen() {
 
   return (
     <Screen>
+      <AiGateBanner />
       <Text className="text-muted mb-2">
         Paste a conversation export or any English text.
       </Text>
@@ -81,7 +85,12 @@ export default function ImportWordsScreen() {
         onChangeText={setText}
         multiline
       />
-      <PrimaryButton title="Extract words" onPress={onExtract} loading={loading} />
+      <PrimaryButton
+        title="Extract words"
+        onPress={onExtract}
+        loading={loading}
+        disabled={!aiAvailable}
+      />
       {error ? <Text className="text-error mt-2">{error}</Text> : null}
       {candidates.length > 0 ? (
         <>

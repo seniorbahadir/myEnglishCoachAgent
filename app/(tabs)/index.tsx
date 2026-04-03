@@ -15,6 +15,8 @@ import { updateStreakIfNeeded } from "../../src/db/profile";
 import { generateVocabularyWords } from "../../src/services/claude";
 import { insertWord } from "../../src/db/words";
 import { useUserStore } from "../../src/stores/user";
+import { useAiAvailable } from "../../src/hooks/useAiAvailable";
+import { AiGateBanner } from "../../src/components/AiGateBanner";
 
 function MenuTile({
   title,
@@ -62,6 +64,7 @@ export default function HomeDashboard() {
   const name = useUserStore((s) => s.name);
   const level = useUserStore((s) => s.level);
   const apiKey = useUserStore((s) => s.apiKey);
+  const aiAvailable = useAiAvailable();
   const suggestion = useUserStore((s) => s.lastLevelSuggestion);
   const insets = useSafeAreaInsets();
   const [due, setDue] = useState(0);
@@ -168,6 +171,8 @@ export default function HomeDashboard() {
             <Text className="text-white text-sm">{suggestion}</Text>
           </Animated.View>
         ) : null}
+
+        <AiGateBanner />
 
         <Animated.View entering={FadeInDown.delay(100).duration(350)}>
           <Text className="text-white text-lg font-bold mb-3">Ana menü</Text>
@@ -278,7 +283,7 @@ export default function HomeDashboard() {
                 title="Başlangıç kelimeleri üret (AI)"
                 onPress={() => void onGenerateStarters()}
                 loading={genLoading}
-                disabled={!apiKey}
+                disabled={!aiAvailable}
               />
             </View>
           </Animated.View>

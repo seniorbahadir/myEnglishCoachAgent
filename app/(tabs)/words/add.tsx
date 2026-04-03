@@ -6,15 +6,19 @@ import { PrimaryButton } from "../../../src/components/PrimaryButton";
 import { fetchWordDefinition } from "../../../src/services/claude";
 import { insertWord } from "../../../src/db/words";
 import { useUserStore } from "../../../src/stores/user";
+import { AiGateBanner } from "../../../src/components/AiGateBanner";
+import { useAiAvailable } from "../../../src/hooks/useAiAvailable";
+
 export default function AddWordScreen() {
   const [word, setWord] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const apiKey = useUserStore((s) => s.apiKey);
+  const aiAvailable = useAiAvailable();
 
   const onSave = async () => {
     if (!apiKey) {
-      setError("Missing API key.");
+      setError("API anahtarı yok. Ayarlar’dan ekleyin.");
       return;
     }
     if (!word.trim()) return;
@@ -40,6 +44,7 @@ export default function AddWordScreen() {
 
   return (
     <Screen>
+      <AiGateBanner />
       <Text className="text-white mb-2">English word or phrase</Text>
       <TextInput
         className="bg-surface text-white rounded-ui px-4 py-3 mb-4 border border-gray-700"
@@ -50,7 +55,12 @@ export default function AddWordScreen() {
         autoCapitalize="none"
       />
       {error ? <Text className="text-error mb-2">{error}</Text> : null}
-      <PrimaryButton title="Fetch definition & save" onPress={onSave} loading={loading} />
+      <PrimaryButton
+        title="Fetch definition & save"
+        onPress={onSave}
+        loading={loading}
+        disabled={!aiAvailable}
+      />
     </Screen>
   );
 }

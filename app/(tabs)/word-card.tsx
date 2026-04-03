@@ -12,6 +12,7 @@ import { PrimaryButton } from "../../src/components/PrimaryButton";
 import { getRandomWord } from "../../src/db/words";
 import { evaluateSentenceUsage } from "../../src/services/claude";
 import { useUserStore } from "../../src/stores/user";
+import { AiGateBanner } from "../../src/components/AiGateBanner";
 import type { WordRow } from "../../src/types";
 
 export default function WordCardScreen() {
@@ -86,6 +87,7 @@ export default function WordCardScreen() {
   return (
     <ScrollView className="flex-1">
       <Screen>
+        <AiGateBanner />
         <Text className="text-muted mb-2">Kelime kartı</Text>
         <Text className="text-3xl font-bold text-primary mb-6">{word.word}</Text>
 

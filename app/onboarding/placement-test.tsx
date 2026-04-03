@@ -9,6 +9,7 @@ import {
   estimateLevelFromPlacement,
 } from "../../src/services/claude";
 import { useUserStore } from "../../src/stores/user";
+import { AiGateBanner } from "../../src/components/AiGateBanner";
 import type { CEFRLevel, PlacementQuestionPayload } from "../../src/types";
 
 const TOTAL = 20;
@@ -93,6 +94,7 @@ export default function PlacementTestScreen() {
   if (error && !question && !loading) {
     return (
       <Screen>
+        <AiGateBanner />
         <Text className="text-error mb-4">{error}</Text>
         <PrimaryButton title="Tekrar dene" onPress={() => void loadQuestion()} />
       </Screen>
@@ -101,6 +103,7 @@ export default function PlacementTestScreen() {
 
   return (
     <Screen>
+      <AiGateBanner />
       <View className="flex-row justify-end mb-4">
         <Pressable onPress={onSkip}>
           <Text className="text-primary">Ana menüye atla</Text>

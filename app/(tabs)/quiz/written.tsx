@@ -10,6 +10,7 @@ import { evaluateWrittenAnswer } from "../../../src/services/claude";
 import { recordQuizOutcome } from "../../../src/services/quiz-outcome";
 import { useQuizStore } from "../../../src/stores/quiz";
 import { useUserStore } from "../../../src/stores/user";
+import { AiGateBanner } from "../../../src/components/AiGateBanner";
 import type { WordWithSrs } from "../../../src/types";
 import { levenshtein, normalizeAnswer } from "../../../src/utils/levenshtein";
 
@@ -133,6 +134,10 @@ export default function WrittenQuiz() {
 
   return (
     <Screen>
+      <AiGateBanner />
+      <Text className="text-muted text-xs mb-2">
+        API anahtarı yoksa cevaplar çevrimdışı (basit) kontrol ile değerlendirilir.
+      </Text>
       <Text className="text-muted mb-2">
         {index + 1} / {queue.length}
       </Text>

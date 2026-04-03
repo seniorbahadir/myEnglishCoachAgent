@@ -17,6 +17,7 @@ import { getNotesForPrompt } from "../../src/db/notes";
 import { saveConversationSession } from "../../src/db/sessions";
 import { upsertErrorPatterns } from "../../src/db/patterns";
 import { useUserStore } from "../../src/stores/user";
+import { AiGateBanner } from "../../src/components/AiGateBanner";
 import type { ChatMessage } from "../../src/types";
 
 function lastN<T>(arr: T[], n: number): T[] {
@@ -34,7 +35,7 @@ export default function ConversationScreen() {
 
   const send = async () => {
     if (!apiKey) {
-      setError("Add your API key in onboarding.");
+      setError("Yapay zeka için Ayarlar’dan API anahtarı gir.");
       return;
     }
     const text = input.trim();
@@ -147,6 +148,7 @@ ${mem || "none"}`;
         <Text className="text-muted text-xs mb-2">
           Online only. Tutor uses your word bank and notes.
         </Text>
+        <AiGateBanner />
         {error ? <Text className="text-error mb-2">{error}</Text> : null}
         <FlatList
           data={messages}
@@ -162,12 +164,12 @@ ${mem || "none"}`;
             value={input}
             onChangeText={setInput}
             multiline
-            editable={!loading}
+            editable={!loading && !!apiKey}
           />
           <Pressable
             className="bg-primary rounded-ui px-4 py-3"
             onPress={() => void send()}
-            disabled={loading}
+            disabled={loading || !apiKey}
           >
             <Text className="text-white font-semibold">Send</Text>
           </Pressable>
@@ -178,6 +180,7 @@ ${mem || "none"}`;
             onPress={() => void endSession()}
             loading={loading}
             variant="outline"
+            disabled={!apiKey}
           />
         </View>
       </Screen>
